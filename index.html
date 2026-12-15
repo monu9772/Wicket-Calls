@@ -3,237 +3,160 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wicket Call Fix | Official Channel</title>
+<title>Wicket Call Fix | Free Cricket Updates</title>
+<meta name="description" content="Join Wicket Call Fix for free cricket match reports and updates.">
 
+<!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=true;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=true;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}
-(window,document,'script',
+(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 
-fbq('init','899297616422553');
-fbq('track','PageView');
+fbq('init', '899297616422553');
+fbq('track', 'PageView');
 </script>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-
 body{
 font-family:Arial,sans-serif;
-background:#050505;
-color:#fff;
-min-height:100vh;
-display:flex;
-align-items:center;
-justify-content:center;
-padding:20px;
-overflow-x:hidden;
+background:#080f1e;
+color:white;text-align:center
 }
-
-.container{
-width:100%;
-max-width:450px;
-background:linear-gradient(160deg,#171717,#090909);
-border:1px solid #bd963d;
-border-radius:25px;
-padding:35px 25px;
-text-align:center;
-box-shadow:0 0 35px #d5a53630;
-position:relative;
-overflow:hidden;
+header{
+padding:25px 15px;
+background:#101d32;
+border-bottom:2px solid #19d98b
 }
-
-.top{
-color:#e9c46a;
-font-size:12px;
-letter-spacing:4px;
-font-weight:bold;
-margin-bottom:20px;
+.logo{font-size:30px;font-weight:900;color:#19e69a}
+.tagline{color:#cbd5e1;margin-top:8px}
+.hero{
+padding:70px 20px 55px;
+background:linear-gradient(145deg,#102c36,#080f1e)
 }
-
-.logo{
-width:105px;
-height:105px;
-border:2px solid #e9bd55;
-border-radius:50%;
-margin:0 auto 22px;
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:53px;
-background:radial-gradient(circle,#4c3713,#111);
-box-shadow:0 0 25px #e9bd5540;
+.hero h1{font-size:36px;margin-bottom:18px}
+.hero h1 span{color:#19e69a}
+.hero p{
+color:#cbd5e1;font-size:17px;
+line-height:1.7;max-width:550px;margin:auto
 }
-
-h1{
-font-size:31px;
-letter-spacing:1px;
-color:#f4d17b;
-margin-bottom:12px;
-}
-
-.subtitle{
-color:#c5c5c5;
-font-size:14px;
-line-height:1.7;
-margin-bottom:20px;
-}
-
-.timer-box{
-background:rgba(233, 193, 106, 0.1);
-border:1px solid #bd963d;
-border-radius:12px;
-padding:10px;
-margin-bottom:20px;
-font-size:14px;
-color:#f4d17b;
-font-weight:600;
-}
-
-#timer{
-font-size:18px;
-color:#20e99c;
-font-weight:bold;
-}
-
-.line{
-height:1px;
-background:linear-gradient(90deg,transparent,#d8aa45,transparent);
-margin:20px 0;
-}
-
 .free{
-display:inline-block;
-border:1px solid #18d58a;
-color:#20e99c;
-padding:11px 22px;
-border-radius:30px;
-font-size:13px;
-font-weight:bold;
-letter-spacing:1px;
-margin-bottom:20px;
-background:#0c2419;
+display:inline-block;margin:25px 0;
+padding:10px 24px;border:1px solid #19e69a;
+border-radius:30px;color:#19e69a;font-weight:bold
 }
-
-.join{
-display:block;
-width:100%;
-padding:18px 10px;
-border-radius:12px;
-background:linear-gradient(90deg,#d6a63f,#ffe39a,#c48b22);
-color:#111;
-font-weight:900;
-font-size:17px;
-text-decoration:none;
-letter-spacing:1px;
-box-shadow:0 0 20px #d6a63f55;
-animation:pulse 2s infinite;
+.join-btn{
+display:inline-block;padding:17px 35px;
+background:#18d98c;color:#07131a;
+text-decoration:none;font-size:19px;
+font-weight:900;border-radius:12px;
+box-shadow:0 5px 25px #18d98c55;
+transition:.3s
 }
-
-@keyframes pulse{
-0%{box-shadow:0 0 10px #d6a63f55}
-50%{box-shadow:0 0 28px #d6a63f99}
-100%{box-shadow:0 0 10px #d6a63f55}
-}
-
+.join-btn:hover{transform:scale(1.05);background:#32f5a7}
+.section{padding:45px 20px}
+.section h2{color:#19e69a;margin-bottom:25px}
 .features{
-display:flex;
-justify-content:space-around;
-gap:8px;
-margin-top:25px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:18px;max-width:850px;margin:auto
 }
-
-.feature{
-font-size:11px;
-color:#d8c69e;
-line-height:1.7;
+.card{
+background:#14243b;padding:25px 15px;
+border-radius:15px;border:1px solid #263c54
 }
-
-.footer{
-margin-top:30px;
-font-size:11px;
-color:#777;
+.card h3{margin-bottom:12px;color:#19e69a}
+.card p{color:#cbd5e1;line-height:1.6}
+footer{
+background:#101d32;padding:25px 15px;
+color:#94a3b8;font-size:13px
 }
-
+footer strong{color:#19e69a}
+@media(max-width:480px){
+.hero h1{font-size:28px}
+.logo{font-size:25px}
+}
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<header>
+<div class="logo">🏏 WICKET CALL FIX</div>
+<div class="tagline">Your Cricket Updates Destination</div>
+</header>
 
-<div class="top">★ OFFICIAL TELEGRAM CHANNEL ★</div>
+<section class="hero">
+<h1>WELCOME TO <span>WICKET CALL FIX</span></h1>
+<p>
+Get cricket match reports, match updates
+and important cricket information on Telegram.
+</p>
 
-<div class="logo">🏏</div>
+<div class="free">🎁 100% FREE JOINING</div>
+<br>
 
-<h1>WICKET CALL FIX</h1>
-
-<div class="subtitle">
-Welcome to Wicket Call Fix Official Channel.<br>
-Join our Telegram community for cricket updates.
-</div>
-
-<div class="timer-box">
-Redirecting to Telegram in <span id="timer">15</span> seconds...
-</div>
-
-<div class="line"></div>
-
-<div class="free">
-✓ 100% FREE • NO PAYMENT • NO FEES
-</div>
-
-<a class="join"
-href="https://t.me/+CgKn6SqtGHA0MjI9"
-onclick="trackLeadEvent();">
-✈ JOIN FREE TELEGRAM
+<a class="join-btn"
+href="https://t.me/+muAqMZaJ2NFmZjJl"
+onclick="trackTelegramJoin()">
+✈ JOIN TELEGRAM NOW
 </a>
+</section>
+
+<section class="section">
+<h2>WHY JOIN US?</h2>
 
 <div class="features">
-<div class="feature">🏏<br>CRICKET</div>
-<div class="feature">🔔<br>UPDATES</div>
-<div class="feature">🆓<br>FREE JOIN</div>
+<div class="card">
+<h3>🏏 Cricket Updates</h3>
+<p>Stay updated with cricket match information.</p>
 </div>
 
-<div class="line"></div>
-
-<div class="footer">
-© 2026 WICKET CALL FIX<br>
-ALL RIGHTS RESERVED
+<div class="card">
+<h3>📊 Match Reports</h3>
+<p>Get match reports and cricket-related updates.</p>
 </div>
 
+<div class="card">
+<h3>🎁 Completely Free</h3>
+<p>No joining fee. Join our Telegram channel free.</p>
 </div>
+</div>
+</section>
+
+<section class="section">
+<h2>JOIN OUR TELEGRAM CHANNEL</h2>
+<p style="color:#cbd5e1;margin-bottom:25px">
+Don't miss the latest cricket updates.
+</p>
+
+<a class="join-btn"
+href="https://t.me/+muAqMZaJ2NFmZjJl"
+onclick="trackTelegramJoin()">
+JOIN NOW - FREE
+</a>
+</section>
+
+<footer>
+<strong>WICKET CALL FIX</strong>
+<p style="margin-top:10px">
+© 2026 Wicket Call Fix. All Rights Reserved.
+</p>
+</footer>
 
 <script>
-    const telegramLink = "https://t.me/+CgKn6SqtGHA0MjI9";
-
-    function trackLeadEvent() {
-        fbq('track', 'Lead', {
-            currency: 'INR',
-            value: 0.00
-        });
-    }
-
-    // 15 Second Timer Logic & Auto Redirect with Lead Event
-    let secondsLeft = 15;
-    const timerElement = document.getElementById('timer');
-
-    const countdown = setInterval(() => {
-        secondsLeft--;
-        timerElement.textContent = secondsLeft;
-
-        if (secondsLeft <= 0) {
-            clearInterval(countdown);
-            trackLeadEvent();
-            window.location.href = telegramLink;
-        }
-    }, 1000);
+function trackTelegramJoin(){
+if(typeof fbq === 'function'){
+fbq('track', 'Subscribe');
+}
+}
 </script>
 
 </body>
